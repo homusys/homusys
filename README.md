@@ -4,8 +4,8 @@ I am currently employed as a Full stack developer at a startup,
 where I am continuously developing my skills and gaining experience
 in software development.
 
-I'm always interested in connecting with fellow developers and exploring opportunities to collaborate on interesting projects.
-Whether it's an open-source contribution, a side project, or sharing ideas, feel free to reach out!
+I'm always interested in connecting with fellow developers and exploring
+opportunities to collaborate on interesting projects. Feel free to reach out!
 
 Checkout my [website](https://homusys.github.io/personal-website/).
 
